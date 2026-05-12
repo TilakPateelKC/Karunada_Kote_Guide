@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFF8E1">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/poiImage"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="#DDD"
+            android:contentDescription="Fort Image" />
+
+        <TextView
+            android:id="@+id/poiTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fort Name"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#3E2723"
+            android:paddingTop="12dp" />
+
+        <TextView
+            android:id="@+id/poiHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="History"
+            android:textSize="15sp"
+            android:textColor="#4E342E"
+            android:paddingTop="10dp" />
+
+        <TextView
+            android:id="@+id/poiRoute"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Route"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#5D4037"
+            android:paddingTop="12dp" />
+
+        <Button
+            android:id="@+id/routeBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SHOW GUIDE ROUTE"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/openMapBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OPEN IN GOOGLE MAPS"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#2E7D32"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/playBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="▶ Play Audio"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#6D4C41"
+            android:textColor="#FFFFFF" />
+        <Button
+            android:id="@+id/photoBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📸 Capture Photo"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#1976D2"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/closeBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Close"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#BDBDBD"
+            android:textColor="#000000" />
+
+    </LinearLayout>
+</ScrollView>

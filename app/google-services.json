@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "719093392244",
+    "firebase_url": "https://karunadakoteguide-a5173-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "karunadakoteguide-a5173",
+    "storage_bucket": "karunadakoteguide-a5173.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719093392244:android:dfe1b6f50f77f11d788221",
+        "android_client_info": {
+          "package_name": "com.example.karunadakoteguide"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "719093392244-t6a5fr64tp3o1hjgucfvt63j1vnhj9sc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkHBFSV64t6MKlrCEhF1-tXFxOYpZ_w7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "719093392244-t6a5fr64tp3o1hjgucfvt63j1vnhj9sc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

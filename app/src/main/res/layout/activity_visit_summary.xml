@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/summaryTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 Visit Summary"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#3E2723"
+            android:gravity="center"
+            android:layout_marginTop="25dp" />
+
+        <TextView
+            android:id="@+id/userEmailText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="User"
+            android:textSize="18sp"
+            android:textColor="#4E342E"
+            android:gravity="center"
+            android:layout_marginTop="25dp" />
+
+        <TextView
+            android:id="@+id/visitedSummaryText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visited Forts"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#5D4037"
+            android:gravity="center"
+            android:layout_marginTop="30dp" />
+
+        <TextView
+            android:id="@+id/challengeSummaryText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Challenges"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#5D4037"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/badgeSummaryText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Badge"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:gravity="center"
+            android:layout_marginTop="28dp" />
+
+        <TextView
+            android:id="@+id/finalMessageText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Message"
+            android:textSize="17sp"
+            android:textColor="#4E342E"
+            android:gravity="center"
+            android:lineSpacingExtra="5dp"
+            android:background="#EFEBE9"
+            android:padding="16dp"
+            android:layout_marginTop="28dp" />
+
+        <Button
+            android:id="@+id/shareSummaryBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SHARE SUMMARY"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#2E7D32"
+            android:layout_marginTop="28dp" />
+
+        <Button
+            android:id="@+id/backBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="BACK TO MAP"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#6D4C41"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>

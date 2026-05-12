@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📸 Photo Challenge"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#3E2723"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/challengeProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Completed: 0/5"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#5D4037"
+            android:gravity="center"
+            android:layout_marginTop="25dp" />
+
+        <CheckBox
+            android:id="@+id/ch1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Find and photograph the main fort gate"
+            android:textSize="17sp"
+            android:textColor="#3E2723"
+            android:layout_marginTop="25dp" />
+
+        <CheckBox
+            android:id="@+id/ch2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Capture a fort wall or bastion"
+            android:textSize="17sp"
+            android:textColor="#3E2723" />
+
+        <CheckBox
+            android:id="@+id/ch3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Find a temple, mosque, or old structure"
+            android:textSize="17sp"
+            android:textColor="#3E2723" />
+
+        <CheckBox
+            android:id="@+id/ch4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Take a photo from a viewpoint"
+            android:textSize="17sp"
+            android:textColor="#3E2723" />
+
+        <CheckBox
+            android:id="@+id/ch5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complete one audio story"
+            android:textSize="17sp"
+            android:textColor="#3E2723" />
+
+        <Button
+            android:id="@+id/certificateBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="VIEW EXPLORER CERTIFICATE"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#2E7D32"
+            android:layout_marginTop="25dp" />
+
+        <Button
+            android:id="@+id/resetChallengeBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="RESET CHALLENGE"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#8D6E63"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/backBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="BACK TO MAP"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#6D4C41"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
